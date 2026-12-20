@@ -4,13 +4,17 @@
 
 This repository is a personal space for exploring science through mathematics and code, bringing together independent studies, numerical implementations, and ongoing learning.
 
-### ✧ Physics
+### ✧ Data
 
-A collection of computational approaches to physical problems, exploring quantum mechanics, numerical methods, differential equations, and the mathematical foundations of physical phenomena.
+Tools and implementations for reading, processing, manipulating, and visualizing datasets, with an emphasis on efficient data handling, numerical analysis, and scientific applications.
 
 ### ✧ Machine Learning
 
-A collection of studies and implementations exploring machine learning algorithms, mathematical foundations, data analysis, and later their applications to scientific problems.
+Studies and implementations exploring machine learning algorithms, mathematical foundations, data analysis, and later their applications to scientific problems.
+
+### ✧ Physics
+
+Computational approaches to physical problems, exploring quantum mechanics, numerical methods, differential equations, and the mathematical foundations of physical phenomena.
 
 ---
 
