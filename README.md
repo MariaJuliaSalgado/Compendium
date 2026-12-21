@@ -4,7 +4,7 @@
 
 This repository is a personal space for exploring science through mathematics and code, bringing together independent studies, numerical implementations, and ongoing learning.
 
-### ✧ Data
+### ✧ Data Analysis
 
 Tools and implementations for reading, processing, manipulating, and visualizing datasets, with an emphasis on efficient data handling, numerical analysis, and scientific applications.
 
