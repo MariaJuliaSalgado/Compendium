@@ -6,7 +6,6 @@ import pandas as pd
 from contextlib import closing
 from Apps.storage import DB_PATH
 
-
 def show_database():
 
     # Create a button that can be switched on and off

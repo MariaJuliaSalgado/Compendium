@@ -16,6 +16,10 @@ Studies and implementations exploring machine learning algorithms, mathematical 
 
 Computational approaches to physical problems, exploring quantum mechanics, numerical methods, differential equations, and the mathematical foundations of physical phenomena.
 
+### ✧ Web Development
+
+Studies and practical experiments in website creation, exploring interactive interfaces, database integration, application architecture, and the development of functional web applications using Python.
+
 ---
 
 *Always learning, always exploring, always a work in progress.*

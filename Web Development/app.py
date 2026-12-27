@@ -3,7 +3,6 @@ import streamlit as st
 import json
 from pathlib import Path
 
-# Import the checklist functionality
 from Apps.checklist import show_checklist
 from Apps.history import show_database
 
